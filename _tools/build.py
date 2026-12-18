@@ -15,7 +15,7 @@ ZIP = '〒901-2214'
 ADDR = '沖縄県宜野湾市我如古4-4-2 613'
 TEL = '080-6485-5626'
 MAIL = 'okinawa.lrmi@gmail.com'
-DESC = ORG + 'では沖縄県における次世代の地域医療に関する事業、調査、政策提言を行っています。'
+DESC = ORG + 'では沖縄県における次世代の地域医療に関する事業、調査、政策提言、MICE事業を行っています。'
 
 
 def enc(t):
@@ -193,7 +193,7 @@ def build_index():
 </picture>
 <div class="hero-text">
 <p class="hero-sub">Okinawa LRMI</p>
-<h1 class="hero-main"><span>沖縄県における</span><span>次世代の地域医療に関する</span><span>事業、調査、政策提言を</span><span>行っています。</span></h1>
+<h1 class="hero-main"><span>沖縄県における</span><span>次世代の地域医療に関する</span><span>事業、調査、政策提言、</span><span>MICE事業を行っています。</span></h1>
 <div class="hero-cta">
 <a class="more" href="facilities.html">研究所案内</a>
 <figure class="qr"><img src="assets/img/qr.svg" alt="このサイトのQRコード" width="80" height="80"><figcaption>スマートフォンで<br>ご覧いただけます</figcaption></figure>
