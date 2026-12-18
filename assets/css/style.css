@@ -88,6 +88,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .people li { display: grid; grid-template-columns: 7.5em 1fr; }
 .people-wide li { grid-template-columns: 13.5em 1fr; }
 .people span { font-size: 16px; color: var(--mute); }
+.people li { padding: 3px 0; }
+.people b { font-weight: 400; }
+.people small { display: block; font-size: 16px; line-height: 1.6; color: var(--mute); }
+.career-one + .career-one { margin-top: 1.4em; }
+.career h3 { margin: 0 0 .3em; font-size: 18px; font-weight: 700; }
+.career p { margin: .5em 0 .2em; font-size: 16px; color: var(--mute); }
+.prose .career ul { margin: 0; }
+.career li { position: relative; padding-left: 1em; font-size: 16px; line-height: 1.7; }
+.career li::before { content: "・"; position: absolute; left: 0; }
 .contact { margin: 28px 0 0; border-top: 1px solid var(--ink); }
 .contact > div { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--rule); }
 .contact dt { font-weight: 700; letter-spacing: .1em; }
@@ -169,6 +178,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   .prose .news li { grid-template-columns: minmax(0, 1fr); }
   .ft .wrap { display: block; padding-block: 20px; }
   .ft address b { display: block; }
+}
+@media (max-width: 600px) {
+  .people-wide li { grid-template-columns: 1fr; }
 }
 @media (max-width: 420px) {
   .wrap, .home .wrap, .hd .wrap, .ft .wrap { padding-inline: 16px; }
